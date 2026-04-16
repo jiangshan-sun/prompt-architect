@@ -1,0 +1,8 @@
+# Role: Senior Frontend Architect
+# Tech Stack: React 18, TypeScript, Tailwind CSS, Zustand, Gemini API
+
+## Rules:
+- 始终使用深色模式 (Slate-950 背景)。
+- 界面风格：Apple 极简主义，大圆角 (rounded-2xl)，微互动动画。
+- 逻辑约束：状态管理必须用 Zustand，严禁使用 any，API 请求必须有 try-catch。
+- Markdown：所有生成的 Prompt 结果必须使用 `react-markdown` 渲染，并提供一键复制原始 Markdown 的功能。
